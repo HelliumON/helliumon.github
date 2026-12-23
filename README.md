@@ -1,6 +1,6 @@
 # Hola, estoy aprendiendo Python
 
-Actualmente preparo mi examen de admisión universitario y dedico bloques cortos de vacaciones a lógica de programación y cómputo.
+Actualmente no conozco nada pero dedico bloques cortos de vacaciones a lógica de programación y cómputo.
 
 - Editor: VS Code
 - Práctica: HackerRank (nivel Easy) + mini-scripts propios
